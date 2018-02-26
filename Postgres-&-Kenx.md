@@ -1,31 +1,57 @@
-# Postgres & Kenx Wiki
+## Debian/Ubuntu install Postgres and start Postgres server
 
-## Database Setup
+Update and install Postgres
+```
+sudo apt-get update
+sudo apt-get install postgresql
+```
 
-$ npm install pg knex --save
+By default, the Postgres user has no password and can hence only connect if ran by the Postgres system user
+```
+sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'postgres';"
+sudo -u postgres psql -c "CREATE DATABASE testdb;"
+sudo -u postgres psql -c "ALTER DATABASE testdb SET TIMEZONE TO 'UTC';"
+```
 
-$ npm install knex -g
+Start Postgres server
+```
+sudo service postgresql start
+```
 
-## Connect to default database
+## Node Package Install
+```
+npm install pg knex --save
+npm install knex -g
+```
 
-$ psql postgres
+## Postgres Commands
 
-## Create Databases
+Connect to default database
+```
+psql postgres
+```
 
-postgres=# create database [database];
+Create databases
+```
+postgres=# create database [database]
+```
 
-## Show Databases
-
+Show databases
+```
 postgres=# \l
+```
 
-## Connect to database
-
+Connect to database
+```
 postgres=# \c [database]
+```
 
-## Show Tables
-
+Show tables
+```
 [database]=# \dt
+```
 
-## Show Table Rows
-
+Show table rows
+```
 [database]=# select * from [table];
+```
