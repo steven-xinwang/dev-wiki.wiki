@@ -18,13 +18,52 @@ Start Postgres server
 sudo service postgresql start
 ```
 
+## Mac install Postgres and start Postgres server
+
+Update and install Postgres
+```
+brew install postgresql
+```
+
+Start Postgres and make sure Postgres starts every time your computer starts up
+```
+pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
+```
+
+## Configuring Postgres
+
+Connect to default database
+```
+psql postgres
+```
+
+List all users
+```
+postgres=# \du
+```
+
+Creating users
+```
+CREATE ROLE username WITH LOGIN PASSWORD 'quoted password'
+```
+
+Change password for existing users
+```
+postgres=# \password postgres
+```
+
+Add the CREATEDB permission to our new user to allow them to create databases
+```
+postgres=# ALTER ROLE patrick CREATEDB;
+```
+
 ## Node Package Install
 ```
 npm install pg knex --save
 npm install knex -g
 ```
 
-## Postgres Commands
+## Database Operations
 
 Connect to default database
 ```
@@ -54,4 +93,9 @@ Show tables
 Show table rows
 ```
 [database]=# select * from [table];
+```
+
+Exit
+```
+\q
 ```
