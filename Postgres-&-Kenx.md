@@ -108,7 +108,7 @@ Created ./knexfile.js
 ```
 
 Update the default info to
-```
+```javascript
 module.exports = {
   test: {
     client: 'pg',
@@ -158,7 +158,7 @@ $ knex migrate:make [migration file name]
 Now, knex has automatically added in a “db/migrations” folder, with a timestamped file inside of it. Here is where we define our schema. It should just contain two empty functions at the moment.
 
 Let’s add in our code to create and drop tables.
-```
+```javascript
 exports.up = function(knex, Promise) {
   return knex.schema.createTable('[table name]', function(table){
     table.increments();
@@ -178,7 +178,7 @@ exports.down = function(knex, Promise) {
 Here, the up function creates the shows table while the down function drops the table. So we now have a schema defined, and a migration file ready to create that schema.
 
 Create a new file called knex.js inside the “db” folder. In this file we specify the environment (test, development, or production), require the knexfile.js, and export the configuration (based on the environment) for our database:
-```
+```javascript
 var environment = process.env.NODE_ENV || 'development';
 var config = require('../knexfile.js')[environment];
 
@@ -200,7 +200,7 @@ $ knex seed:make [seed file name] --env development
 ```
 
 This will generate a folder called “seeds/development” in the “db” directory of your project, and in that file there will be a boilerplate setup for inserting data into the database
-```
+```javascript
 exports.seed = function(knex, Promise) {
   return Promise.join(
     // Deletes ALL existing entries
@@ -215,7 +215,7 @@ exports.seed = function(knex, Promise) {
 ```
 
 Let’s change the file so we’re inserting relevant data. Notice how there’s also built-in promises so that the data will be seeded in the order that we specify
-```
+```javascript
 exports.seed = function(knex, Promise) {
   return knex('data').del() // Deletes ALL existing entries
     .then(function() { // Inserts seed entries one by one in series
