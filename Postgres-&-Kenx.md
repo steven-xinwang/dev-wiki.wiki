@@ -191,7 +191,7 @@ $ knex migrate:latest --env development
 $ knex migrate:latest --env test
 ```
 
-## Knex Seeds
+## Knex Seeding
 
 Seeding is simply the process of populating the database with initial data. Knex utilizes seed files for this.
 Run the following in your terminal to create a seed for development
