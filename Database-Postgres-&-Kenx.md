@@ -266,5 +266,7 @@ Before moving on, follow the same process for the test seed. Just use the same d
 ## Reference
 
 http://mherman.org/blog/2016/04/28/test-driven-development-with-node/#.WpR_bxNubOT
+
 http://knexjs.org/
+
 https://www.postgresql.org/docs/9.6/static/manage-ag-tablespaces.html
