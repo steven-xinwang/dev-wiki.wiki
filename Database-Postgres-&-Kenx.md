@@ -191,6 +191,13 @@ $ knex migrate:latest --env development
 $ knex migrate:latest --env test
 ```
 
+Rollback
+```
+$ knex migrate:rollback --env development
+```
+
+Need to redo the migration after rollback
+
 ## Knex Seeding
 
 Seeding is simply the process of populating the database with initial data. Knex utilizes seed files for this.
