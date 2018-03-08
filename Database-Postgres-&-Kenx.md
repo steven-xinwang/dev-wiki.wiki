@@ -6,6 +6,14 @@ $ sudo apt-get update
 $ sudo apt-get install postgresql
 ```
 
+Start Postgres server
+```
+$ sudo service postgresql start
+```
+
+## Create Database User
+
+
 Creating database user
 ```
 $ sudo -u postgres createuser <username>
@@ -24,11 +32,6 @@ psql=# alter user <username> with encrypted password '<password>';
 Granting privileges on database
 ```
 psql=# grant all privileges on database <dbname> to <username> ;
-```
-
-Start Postgres server
-```
-$ sudo service postgresql start
 ```
 
 ## Install Postgres and start Postgres server (Mac)
