@@ -32,9 +32,13 @@ pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
 
 ## Configure Postgres
 
-Connect to default database
+Connect to default database Mac
 ```
 $ psql postgres
+```
+Connect to default database Ubuntu
+```
+$ sudo -u postgres psql
 ```
 
 List all users
