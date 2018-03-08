@@ -6,11 +6,24 @@ $ sudo apt-get update
 $ sudo apt-get install postgresql
 ```
 
-By default, the Postgres user has no password and can hence only connect if ran by the Postgres system user
+Creating database user
 ```
-$ sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'postgres';"
-$ sudo -u postgres psql -c "CREATE DATABASE testdb;"
-$ sudo -u postgres psql -c "ALTER DATABASE testdb SET TIMEZONE TO 'UTC';"
+$ sudo -u postgres createuser <username>
+```
+
+Creating Database
+```
+$ sudo -u postgres createdb <dbname>
+```
+Giving the user a password
+```
+$ sudo -u postgres psql
+psql=# alter user <username> with encrypted password '<password>';
+```
+
+Granting privileges on database
+```
+psql=# grant all privileges on database <dbname> to <username> ;
 ```
 
 Start Postgres server
