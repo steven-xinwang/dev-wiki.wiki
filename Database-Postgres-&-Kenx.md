@@ -168,6 +168,24 @@ This sets up three different settings for our databases:
 2.development - for developing, again on the local environment
 3.production - for the production environment
 
+```
+  development: {
+    client: 'pg',
+		connection: {
+			host: 'localhost',
+			user: 'steven',
+			password: 'omgsteven!',
+			database: 'omg_data'
+		},
+    migrations: {
+      directory: __dirname + '/db/migrations'
+    },
+    seeds: {
+      directory: __dirname + '/db/seeds/development'
+    }
+  }
+```
+
 ## Knex Migration
 
 Now, we can add schema migrations. Migrations allow us to define and update the database schema. We can create migrations in the terminal like so:
