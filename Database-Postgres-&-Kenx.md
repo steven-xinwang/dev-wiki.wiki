@@ -171,12 +171,12 @@ This sets up three different settings for our databases:
 ```
   development: {
     client: 'pg',
-		connection: {
-			host: 'localhost',
-			user: 'steven',
-			password: 'omgsteven!',
-			database: 'omg_data'
-		},
+    connection: {
+      host: 'localhost',
+      user: '[your username]',
+      password: '[your password]',
+      database: '[your database]'
+    },
     migrations: {
       directory: __dirname + '/db/migrations'
     },
