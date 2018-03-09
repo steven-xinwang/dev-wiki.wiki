@@ -114,6 +114,11 @@ Exit
 [database]=# \q
 ```
 
+## Import CSV file data to database
+```
+\copy [table name] from './xxx.csv' delimiter ',' csv header
+```
+
 ## Postgres & Knex Node Package Install
 ```
 $ npm install pg knex --save
