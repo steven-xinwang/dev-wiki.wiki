@@ -58,6 +58,7 @@ class PassportController extends Controller
       $api_auth_client_id = env('API_AUTH_CLIENT_ID', 1);
 ...
 ```
+```
 // .env file
 API_AUTH_CLIENT_ID=2
 API_AUTH_CLIENT_SECRET=oGhkm0EPSjqxJBMkaWNZ6lIuuZoby4ev787yW6cO
