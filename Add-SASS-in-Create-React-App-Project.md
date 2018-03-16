@@ -41,3 +41,7 @@ SASS will run when build the app.
 ```
 yarn build
 ```
+
+## Reference
+
+https://hackernoon.com/using-sass-with-create-react-app-without-ejecting-b5f4f827ed9e
