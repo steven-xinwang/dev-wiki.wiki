@@ -46,6 +46,11 @@ Start Postgres and make sure Postgres starts every time your computer starts up
 pg_ctl -D /usr/local/var/postgres start && brew services start postgresql
 ```
 
+Restart Postgres server
+```
+brew services restart postgresql
+```
+
 ## Configure Postgres
 
 Connect to default database Mac
