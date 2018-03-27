@@ -119,6 +119,11 @@ Exit
 [database]=# \q
 ```
 
+## Clean Table Data
+```
+truncate [table name];
+```
+
 ## Import CSV file data to database
 ```
 \copy [table name] from './xxx.csv' delimiter ',' csv header
