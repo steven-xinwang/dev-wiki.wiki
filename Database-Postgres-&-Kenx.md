@@ -121,7 +121,7 @@ Exit
 
 ## Clean Table Data
 ```
-truncate [table name];
+[database]=# truncate [table name];
 ```
 
 ## Import CSV file data to database
