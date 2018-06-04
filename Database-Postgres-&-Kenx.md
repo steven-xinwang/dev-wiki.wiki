@@ -23,6 +23,18 @@ Creating Database
 ```
 $ sudo -u postgres createdb <dbname>
 ```
+```
+postgres=# create <dbname>
+```
+
+Deleting Database
+```
+$ sudo -u postgres drop <dbname>
+```
+```
+postgres=# drop <dbname>
+```
+
 Giving the user a password
 ```
 $ sudo -u postgres psql
@@ -123,6 +135,17 @@ Exit
 ```
 [database]=# truncate [table name];
 ```
+
+## export data to sql file
+```
+pg_dump -U username databasename >>sqlfile.sql
+```
+
+## import data from sql file
+```
+psql -U username databasename < sqlfile.sql
+```
+
 
 ## Import CSV file data to database
 ```
