@@ -35,6 +35,14 @@ $ sudo -u postgres drop <dbname>
 postgres=# drop <dbname>
 ```
 
+```
+ERROR:  database "omg_data" is being accessed by other users
+DETAIL:  There is 1 other session using the database.
+```
+```
+sudo service postgresql restart
+```
+
 Giving the user a password
 ```
 $ sudo -u postgres psql
