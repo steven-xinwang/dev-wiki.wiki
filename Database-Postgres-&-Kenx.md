@@ -24,7 +24,7 @@ Creating Database
 $ sudo -u postgres createdb <dbname>
 ```
 ```
-postgres=# create <dbname>
+postgres=# create database <dbname>
 ```
 
 Deleting Database
@@ -32,7 +32,7 @@ Deleting Database
 $ sudo -u postgres drop <dbname>
 ```
 ```
-postgres=# drop <dbname>
+postgres=# drop database <dbname>
 ```
 
 ```
