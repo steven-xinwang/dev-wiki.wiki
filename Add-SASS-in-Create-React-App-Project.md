@@ -2,7 +2,7 @@
 
 Ruby is already pre-installed in Mac, just need to install SASS
 ```
-sudo gem install sass
+npm install -g sass
 ```
 
 File structure changes:
