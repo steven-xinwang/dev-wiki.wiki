@@ -275,6 +275,9 @@ $ knex migrate:latest --env development
 $ knex migrate:latest --env test
 ```
 
+Add and remove columns
+http://perkframework.com/v1/guides/database-migrations-knex.html
+
 Rollback
 ```
 $ knex migrate:rollback --env development
